@@ -1,11 +1,11 @@
-body {
+body { /* General Styles buat seluruh body*/
     font-family: Arial, sans-serif;
     background-color: #f0f2f5;
     margin: 0;
     padding: 0;
 }
 
-#header {
+#header {   /* Styles buat judul web */
     background-color: #004aad;
     color: white;
     text-align: center;
@@ -22,7 +22,7 @@ body {
     font-size: 16px;
 }
 
-.container {
+.container { /* Styles buat container utama  */
     max-width: 800px;
     margin: 20px auto;
     padding: 0 15px;
@@ -41,7 +41,7 @@ body {
     margin-top: 0;
 }
 
-footer {
+footer {    /* Styles buat footer, WM (Air dan mark zumberk) */
     text-align: center;
     background-color: #004aad;
     color: white;
